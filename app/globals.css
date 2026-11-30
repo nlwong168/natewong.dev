@@ -58,7 +58,7 @@
 
 :root {
   @variant md {
-    --text-h1: 10rem;
+    --text-h1: 4rem;
   }
 }
 

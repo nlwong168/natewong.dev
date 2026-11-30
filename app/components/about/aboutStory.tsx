@@ -7,7 +7,7 @@ export default function AboutStory() {
         <div className="flex flex-col md:flex-row">
           <h2 className="mb-4 md:w-1/2">My Story</h2>
           <div className="md:w-1/2">
-            <h3 className="font-semibold">
+            <h3>
               I’ve been building for the web for over a decade, and I’ve spent
               just as long learning to see like a photographer.
             </h3>

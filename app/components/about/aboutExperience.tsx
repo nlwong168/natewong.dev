@@ -29,7 +29,7 @@ export default function AboutExperience() {
                       {job.dates}
                     </p>
                     <div>
-                      <h4 className="mb-2">{job.role}</h4>
+                      <h3 className="mb-2">{job.role}</h3>
                       <p className="mb-2">{job.description}</p>
                       <p>{job.tags}</p>
                     </div>

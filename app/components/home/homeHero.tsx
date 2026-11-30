@@ -19,9 +19,7 @@ export default function HomeHero() {
             />
           </div>
           <div className="flex flex-col justify-center md:order-first">
-            <h1 className="mt-4 text-4xl font-medium tracking-tight md:text-6xl">
-              Hi, I'm Nate
-            </h1>
+            <h1 className="mt-4">Hi, I'm Nate</h1>
             <h2 className="mt-4 max-w-xl">
               I'm a <span className="underline">developer</span>,{" "}
               <span className="underline">photographer</span>,{" "}
