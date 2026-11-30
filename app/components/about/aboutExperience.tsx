@@ -7,7 +7,7 @@ import Container from "@/app/components/container";
 
 export default function AboutExperience() {
   return (
-    <section className="bg-surface py-6 md:py-12">
+    <section className="bg-accent py-6 md:py-12">
       <Container>
         {/* start of experience section */}
         <div className="flex flex-col md:flex-row">

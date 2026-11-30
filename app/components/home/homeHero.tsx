@@ -22,7 +22,7 @@ export default function HomeHero() {
             <h1 className="mt-4 text-4xl font-medium tracking-tight md:text-6xl">
               Hi, I'm Nate
             </h1>
-            <h2 className="mt-4 max-w-xl text-2xl text-stone">
+            <h2 className="mt-4 max-w-xl text-2xl text-accent">
               I'm a <span className="underline">developer</span>,{" "}
               <span className="underline">photographer</span>,{" "}
               <span className="underline">world traveler</span>, and{" "}

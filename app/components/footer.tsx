@@ -31,8 +31,8 @@ export default function Footer() {
             ))}
           </div>
         </div>
-        <hr className="border-muted mb-4" />
-        <div className="text-muted text-xs">
+        <hr className="mb-4" />
+        <div className="text-xs">
           <span>© 2026 Nate Wong · Chicago</span>
         </div>
       </Container>

@@ -2,14 +2,6 @@
 
 /* Colors from the theme sheet */
 @theme {
-  /* Old Variables*/
-  --color-paper: #f7f7f4;
-  --color-surface: #fcfcfa;
-  --color-stone: #e8e8e3;
-  --color-line: #deded8;
-  --color-muted: #6a6a66;
-  --color-ink-soft: #45453f;
-
   /* New Variables*/
   --color-carbon: #15171a; /* Dark Sections with texture */
   --color-accent: #ff7a45; /* Primary Buttons and high lights */
@@ -27,6 +19,6 @@
 }
 
 body {
-  background: var(--color-paper);
+  background: var(--color-accent);
   color: var(--color-ink);
 }

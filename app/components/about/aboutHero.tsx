@@ -17,11 +17,11 @@ export default function AboutHero() {
             priority
           />
           <div className="md:max-w-1/2 lg:max-w-2/3">
-            <p className="font-mono text-sm text-muted">// about</p>
+            <p className="font-mono text-sm">// about</p>
             <h1 className="mt-4 text-4xl font-medium tracking-tight md:text-6xl">
               Ten years on the web. Six behind the camera.
             </h1>
-            <p className="mt-4 max-w-xl text-lg text-ink-soft">
+            <p className="mt-4 max-w-xl text-lg">
               I’m a frontend developer in Chicago. I care about websites that
               load fast, read clearly, and feel considered down to the last
               pixel.
