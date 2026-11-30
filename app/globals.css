@@ -2,12 +2,11 @@
 
 /* Colors from the theme sheet */
 @theme {
-  /* New Variables*/
   --color-carbon: #15171a; /* Dark Sections with texture */
   --color-accent: #ff7a45; /* Primary Buttons and high lights */
-  --color-ink: #16181c; /* Text on steal and status bars */
+  --color-ink: #16181c; /* Text on steel and status bars */
   --color-steel: #e3e4e6; /* Light page background */
-  --color-chalk: #ededea; /* Text on carbon and Cards on steal backgrounds */
+  --color-chalk: #ededea; /* Text on carbon and Cards on steel backgrounds */
 
   --container-site: 73.75rem; /* 1180px */
 }
@@ -19,6 +18,6 @@
 }
 
 body {
-  background: var(--color-accent);
+  background: var(--color-steel);
   color: var(--color-ink);
 }
