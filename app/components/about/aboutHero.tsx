@@ -21,7 +21,7 @@ export default function AboutHero() {
             <h1 className="mt-4 text-h1">
               Ten years on the web. Six behind the camera.
             </h1>
-            <p className="mt-4 max-w-xl text-lg">
+            <p className="mt-4 max-w-xl">
               I’m a frontend developer in Chicago. I care about websites that
               load fast, read clearly, and feel considered down to the last
               pixel.

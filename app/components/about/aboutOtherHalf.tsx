@@ -11,7 +11,7 @@ export default function AboutOtherHalf() {
     <section className="bg-surface py-6 md:py-12">
       <Container>
         <div className="flex flex-col md:flex-row md:items-center">
-          <h2 className="text-3xl font-bold mb-4 md:w-1/3">The Other Half</h2>
+          <h2 className="mb-4 md:w-1/3">The Other Half</h2>
 
           {/* Image Gallery & Text Container*/}
           <div className="w-[100%] flex flex-col justify-between gap-4 md:1-2/3 md:flex-row md:gap-10">
@@ -39,11 +39,7 @@ export default function AboutOtherHalf() {
               <p className="mb-2">
                 I also shoot headshots, portraits, and real estate in Chicago.
               </p>
-              <Link
-                href="https://www.natewongphotography.com/"
-                target="_blank"
-                className="text-accent font-bold"
-              >
+              <Link href="https://www.natewongphotography.com/" target="_blank">
                 See my photography{" "}
                 <span aria-hidden="true" className="inline-block ml-2">
                   ↗

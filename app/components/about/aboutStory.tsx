@@ -5,9 +5,9 @@ export default function AboutStory() {
     <section className="py-6 md:py-12">
       <Container>
         <div className="flex flex-col md:flex-row">
-          <h2 className="text-3xl font-bold mb-4 md:w-1/2">My Story</h2>
+          <h2 className="mb-4 md:w-1/2">My Story</h2>
           <div className="md:w-1/2">
-            <h3 className="text-lg font-semibold">
+            <h3 className="font-semibold">
               I’ve been building for the web for over a decade, and I’ve spent
               just as long learning to see like a photographer.
             </h3>

@@ -12,7 +12,7 @@ export default function AboutExperience() {
         {/* start of experience section */}
         <div className="flex flex-col md:flex-row">
           {/* Header of experience section */}
-          <h2 className="text-3xl font-bold mb-4 md:w-1/3">Experience</h2>
+          <h2 className="mb-4 md:w-1/3">Experience</h2>
 
           {/* Container of experience array mapping */}
           <div className="md:1-2/3">
@@ -29,9 +29,9 @@ export default function AboutExperience() {
                       {job.dates}
                     </p>
                     <div>
-                      <h4 className="text-lg font-semibold mb-2">{job.role}</h4>
+                      <h4 className="mb-2">{job.role}</h4>
                       <p className="mb-2">{job.description}</p>
-                      <p className="text-sm text-gray-600">{job.tags}</p>
+                      <p>{job.tags}</p>
                     </div>
                   </div>
                 </li>

@@ -7,7 +7,7 @@ export default function HomeLatestWork() {
     <section className="py-6 md:py-12">
       <Container>
         <div className="flex content-center justify-between mb-8">
-          <h2 className="text-3xl font-bold">Latest</h2>
+          <h2>Latest</h2>
           <span>// projects</span>
         </div>
         <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -23,9 +23,9 @@ export default function HomeLatestWork() {
                 />
               </div>
               <p>
-                <span className="text-accent">{item.type}</span> · {item.date}
+                <span>{item.type}</span> · {item.date}
               </p>
-              <h3 className="text-xl my-2">{item.title}</h3>
+              <h3 className="my-2">{item.title}</h3>
               <p>{item.summary}</p>
             </li>
           ))}
