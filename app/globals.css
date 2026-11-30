@@ -2,15 +2,22 @@
 
 /* Colors from the theme sheet */
 @theme {
+  /* Old Variables*/
   --color-paper: #f7f7f4;
   --color-surface: #fcfcfa;
   --color-stone: #e8e8e3;
   --color-line: #deded8;
   --color-muted: #6a6a66;
   --color-ink-soft: #45453f;
-  --color-ink: #111111;
-  --color-accent: #2b4fd9;
-  --container-site: 70rem;
+
+  /* New Variables*/
+  --color-carbon: #15171a; /* Dark Sections with texture */
+  --color-accent: #ff7a45; /* Primary Buttons and high lights */
+  --color-ink: #16181c; /* Text on steal and status bars */
+  --color-steel: #e3e4e6; /* Light page background */
+  --color-chalk: #ededea; /* Text on carbon and Cards on steal backgrounds */
+
+  --container-site: 73.75rem; /* 1180px */
 }
 
 /* Fonts (loaded in layout.tsx) */
