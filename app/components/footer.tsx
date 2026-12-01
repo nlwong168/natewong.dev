@@ -19,7 +19,6 @@ export default function Footer() {
             href={link.link}
             external
             variant={link.variant}
-            className="mt-8"
           >
             {link.name}
           </Button>
@@ -40,7 +39,12 @@ type FooterLink = {
 };
 
 const links: FooterLink[] = [
-  { name: "Email me", link: "mailto:nlwong168@gmail.com", variant: "accent" },
+  {
+    name: "Email me",
+    link: "mailto:nlwong168@gmail.com",
+    variant: "accent",
+    external: false,
+  },
   {
     name: "LinkedIn",
     link: "https://www.linkedin.com/in/nathaniel-wong-634770b4/",
