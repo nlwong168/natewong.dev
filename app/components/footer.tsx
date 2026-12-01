@@ -1,47 +1,48 @@
-import Link from "next/link";
-
-import Container from "@/app/components/container";
+import Section from "@/app/components/section";
+import Button from "@/app/components/button";
 
 export default function Footer() {
   return (
-    <section className="bg-ink py-6 md:py-12">
-      <Container>
-        <div>
-          <p className="mb-4">// contact</p>
-          <h2 className="mb-6">let's build something.</h2>
-          <p className="mb-8">
-            I’m looking for frontend roles in Chicago or remote, and I take on a
-            few freelance projects at a time.
-          </p>
-          <div className="flex gap-4 flex-wrap mb-14 md:mb-20">
-            {/** Footer Links */}
-            {links.map((link) => (
-              <div key={link.name}>
-                <Link
-                  href={link.link}
-                  target="_blank"
-                  className="inline-flex items-center h-12 rounded bg-white px-6 border-1 border-solid hover:bg-ink"
-                >
-                  {link.name}{" "}
-                  <span aria-hidden="true" className="inline-block ml-2">
-                    ↗
-                  </span>
-                </Link>
-              </div>
-            ))}
-          </div>
+    <Section tone="carbon">
+      <div>
+        <p className="mb-4">// contact</p>
+        <h2 className="mb-6">let's build something.</h2>
+        <p className="mb-8">
+          I’m looking for frontend roles in Chicago or remote, and I take on a
+          few freelance projects at a time.
+        </p>
+        <div className="flex gap-4 flex-wrap mb-14 md:mb-20">
+          {/** Footer Links */}
+          {links.map((link) => (
+            <div key={link.name}>
+              <Button
+                href={link.link}
+                external
+                variant={link.variant}
+                className="mt-8"
+              >
+                {link.name}
+              </Button>
+            </div>
+          ))}
         </div>
-        <hr className="mb-4" />
-        <div>
-          <span>© 2026 Nate Wong · Chicago</span>
-        </div>
-      </Container>
-    </section>
+      </div>
+      <hr className="mb-4" />
+      <div>
+        <span>© 2026 Nate Wong · Chicago</span>
+      </div>
+    </Section>
   );
 }
 
-const links = [
-  { name: "Email Me", link: "/" },
-  { name: "LinkedIn", link: "/" },
-  { name: "Github", link: "/" },
+type FooterLink = {
+  name: string;
+  link: string;
+  variant: "accent" | "secondary";
+};
+
+const links: FooterLink[] = [
+  { name: "Email Me", link: "/", variant: "accent" },
+  { name: "LinkedIn", link: "/", variant: "secondary" },
+  { name: "Github", link: "/", variant: "secondary" },
 ];

@@ -3,6 +3,7 @@ import headshot from "@/public/nate-headshot.jpg";
 
 import Section from "@/app/components/section";
 import Eyebrow from "@/app/components/eyebrow";
+import Button from "@/app/components/button";
 
 export default function AboutHero() {
   return (
@@ -25,12 +26,14 @@ export default function AboutHero() {
             I’m a frontend developer in Chicago. I care about websites that load
             fast, read clearly, and feel considered down to the last pixel.
           </p>
-          <a
-            href="#"
-            className="mt-8 inline-flex h-12 items-center rounded bg-accent px-6 text-sm font-medium text-white"
+          <Button
+            href="/2026 Nate Wong Resume.pdf"
+            external
+            variant="secondary"
+            className="mt-8"
           >
             Download resume
-          </a>
+          </Button>
         </div>
       </div>
     </Section>
