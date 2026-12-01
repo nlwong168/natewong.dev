@@ -8,6 +8,7 @@ import Container from "@/app/components/container";
 type SectionProps = {
   children: React.ReactNode;
   tone?: "steel" | "carbon";
+  as?: "section" | "footer";
   className?: string;
   id?: string;
 };
@@ -21,12 +22,13 @@ const tones = {
 export default function Section({
   children,
   tone = "steel",
+  as: Tag = "section",
   className = "",
   id,
 }: SectionProps) {
   return (
-    <section id={id} className={`py-16 md:py-24 ${tones[tone]}`}>
+    <Tag id={id} className={`py-16 md:py-24 ${tones[tone]}`}>
       <Container className={className}>{children}</Container>
-    </section>
+    </Tag>
   );
 }

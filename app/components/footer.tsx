@@ -1,35 +1,32 @@
 import Section from "@/app/components/section";
+import Eyebrow from "@/app/components/eyebrow";
 import Button from "@/app/components/button";
 
 export default function Footer() {
   return (
-    <Section tone="carbon">
-      <div>
-        <p className="mb-4">// contact</p>
-        <h2 className="mb-6">let's build something.</h2>
-        <p className="mb-8">
-          I’m looking for frontend roles in Chicago or remote, and I take on a
-          few freelance projects at a time.
-        </p>
-        <div className="flex gap-4 flex-wrap mb-14 md:mb-20">
-          {/** Footer Links */}
-          {links.map((link) => (
-            <div key={link.name}>
-              <Button
-                href={link.link}
-                external
-                variant={link.variant}
-                className="mt-8"
-              >
-                {link.name}
-              </Button>
-            </div>
-          ))}
-        </div>
+    <Section tone="carbon" as="footer" id="contact">
+      <Eyebrow>// contact</Eyebrow>
+      <h2 className="mt-3">Let's build something.</h2>
+      <p className="mt-6 max-w-140 opacity-75">
+        I’m looking for frontend roles in Chicago or remote, and I take on a few
+        freelance projects at a time.
+      </p>
+      <div className="mt-8 flex flex-wrap gap-3">
+        {/** Footer Links */}
+        {links.map((link) => (
+          <Button
+            key={link.name}
+            href={link.link}
+            external
+            variant={link.variant}
+            className="mt-8"
+          >
+            {link.name}
+          </Button>
+        ))}
       </div>
-      <hr className="mb-4" />
-      <div>
-        <span>© 2026 Nate Wong · Chicago</span>
+      <div className="mt-12 flex flex-wrap justify-between gap-3 border-t border-chalk/15 pt-5 font-mono text-meta opacity-60">
+        <span>© 2026 Nate Wong</span>
       </div>
     </Section>
   );
@@ -39,18 +36,21 @@ type FooterLink = {
   name: string;
   link: string;
   variant: "accent" | "secondary";
+  external?: boolean;
 };
 
 const links: FooterLink[] = [
-  { name: "Email Me", link: "/", variant: "accent" },
+  { name: "Email me", link: "mailto:nlwong168@gmail.com", variant: "accent" },
   {
     name: "LinkedIn",
     link: "https://www.linkedin.com/in/nathaniel-wong-634770b4/",
     variant: "secondary",
+    external: true,
   },
   {
     name: "Github",
     link: "https://github.com/nlwong168",
     variant: "secondary",
+    external: true,
   },
 ];

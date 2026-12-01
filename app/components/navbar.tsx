@@ -4,23 +4,26 @@ import Container from "@/app/components/container";
 export default function Navbar() {
   return (
     <header>
-      <Container>
-        <div className="flex justify-between py-7 px-8">
-          <Link href="/" className="text-sm">
-            nate wong
-          </Link>
-          <nav className="grid grid-flow-col gap-6 text-sm">
-            <Link href="/">// work</Link>
-            <Link href="/about">// about</Link>
-            <Link
-              href="/2026 Nate Wong Resume.pdf"
-              target="_blank"
-              className="text-accent font-semibold"
-            >
-              Resume ↗
-            </Link>
-          </nav>
-        </div>
+      <Container className="flex flex-wrap items-center justify-between gap-4 py-5.5">
+        <Link href="/" className="font-mono text-sm">
+          nate wong
+        </Link>
+
+        <nav
+          aria-label="Main"
+          className="flex flex-wrap items-center gap-6 font-mono text-[13px]"
+        >
+          <Link href="/work">// work</Link>
+          <Link href="/about">// about</Link>
+          <a
+            href="/nate-wong-resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium underline decoration-accent decoration-2 underline-offset-6"
+          >
+            resume <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
       </Container>
     </header>
   );
