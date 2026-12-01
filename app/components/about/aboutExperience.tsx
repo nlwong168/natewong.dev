@@ -7,7 +7,7 @@ import Section from "@/app/components/section";
 
 export default function AboutExperience() {
   return (
-    <Section className="bg-accent py-6 md:py-12">
+    <Section>
       {/* start of experience section */}
       <div className="flex flex-col md:flex-row">
         {/* Header of experience section */}

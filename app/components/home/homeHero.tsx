@@ -6,7 +6,7 @@ import nwpEx1 from "@/public/nw_photography/nwp_portraits_5.jpg";
 
 export default function HomeHero() {
   return (
-    <Section className="py-10bg-ink">
+    <Section tone="carbon">
       <div className="grid gap-8 md:grid-cols-[2fr_1fr]">
         <div className="relative aspect-[3/2] flex-1 overflow-hidden rounded md:aspect-[4/5]">
           <Image

@@ -8,7 +8,7 @@ import nwpEx3 from "@/public/nw_photography/OSJ_White_Door_Centered.jpg";
 
 export default function AboutOtherHalf() {
   return (
-    <Section className="bg-surface py-6 md:py-12">
+    <Section>
       <div className="flex flex-col md:flex-row md:items-center">
         <h2 className="mb-4 md:w-1/3">The Other Half</h2>
 

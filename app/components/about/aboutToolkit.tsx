@@ -2,7 +2,7 @@ import Section from "@/app/components/section";
 
 export default function AboutToolkit() {
   return (
-    <Section className="py-6 md:py-12">
+    <Section>
       <div className="flex flex-col md:flex-row">
         <h2 className="mb-4 md:w-1/3">Toolkit</h2>
 
