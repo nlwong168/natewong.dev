@@ -5,7 +5,7 @@ import Container from "@/app/components/container";
 
 export default function AboutHero() {
   return (
-    <section className="pt-12 pb-20 px-8 bg-white">
+    <section className="pt-12 pb-20 bg-white">
       <Container>
         <div className="flex gap-12 items-center justify-center flex-wrap md:flex-row-reverse md:flex-nowrap md:justify-between">
           <Image
