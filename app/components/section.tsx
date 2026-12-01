@@ -1,3 +1,8 @@
+/**
+ * Section - Component
+ * Handles vertical spacing then adds Container component
+ */
+
 import Container from "@/app/components/container";
 
 type SectionProps = {
