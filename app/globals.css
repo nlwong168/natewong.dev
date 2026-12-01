@@ -107,3 +107,20 @@
     font-weight: var(--text-h3--font-weight);
   }
 }
+
+/* Dark carbon-fiber background: bg-carbon */
+@utility bg-carbon {
+  background-color: var(--color-carbon);
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgb(255 255 255 / 0.045) 0 3px,
+      transparent 3px 6px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgb(0 0 0 / 0.35) 0 3px,
+      transparent 3px 6px
+    );
+  background-size: 12px 12px;
+}
