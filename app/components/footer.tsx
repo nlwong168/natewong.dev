@@ -43,6 +43,14 @@ type FooterLink = {
 
 const links: FooterLink[] = [
   { name: "Email Me", link: "/", variant: "accent" },
-  { name: "LinkedIn", link: "/", variant: "secondary" },
-  { name: "Github", link: "/", variant: "secondary" },
+  {
+    name: "LinkedIn",
+    link: "https://www.linkedin.com/in/nathaniel-wong-634770b4/",
+    variant: "secondary",
+  },
+  {
+    name: "Github",
+    link: "https://github.com/nlwong168",
+    variant: "secondary",
+  },
 ];

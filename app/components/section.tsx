@@ -14,7 +14,7 @@ type SectionProps = {
 
 const tones = {
   steel: "bg-steel text-ink",
-  carbon: "bg-carbon text-chalk",
+  carbon: "bg-carbon motion-safe:animate-drift text-chalk",
 };
 
 /** Page section: standard vertical spacing, background tone, and a Container inside. */
