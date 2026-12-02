@@ -1,7 +1,7 @@
 import Section from "@/app/components/section";
 import Eyebrow from "@/app/components/eyebrow";
 
-type SectionHeadingProps = {
+type PageHeadingProps = {
   eyebrow: string;
   header: string;
   intro?: string;
@@ -15,7 +15,7 @@ export default function PageHeader({
   intro,
   className = "",
   children,
-}: SectionHeadingProps) {
+}: PageHeadingProps) {
   return (
     <Section tone="carbon" className={className}>
       <Eyebrow>{eyebrow}</Eyebrow>

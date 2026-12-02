@@ -1,5 +1,9 @@
 import PageHeader from "@/app/components/pageHeader";
 
+export const metadata = {
+  title: "Work · Nate Wong",
+};
+
 export default function Work() {
   return (
     <main>

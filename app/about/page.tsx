@@ -4,6 +4,10 @@ import AboutExperience from "../components/about/aboutExperience";
 import AboutToolkit from "../components/about/aboutToolkit";
 import AboutOtherHalf from "../components/about/aboutOtherHalf";
 
+export const metadata = {
+  title: "About · Nate Wong",
+};
+
 export default function About() {
   return (
     <main>
