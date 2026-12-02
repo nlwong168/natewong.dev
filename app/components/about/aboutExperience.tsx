@@ -25,11 +25,15 @@ export default function AboutExperience() {
           >
             {/* start of experience item container*/}
             <div className="flex flex-wrap flex-col">
-              <p className="mb-2">{job.dates}</p>
+              <p className="mb-2 font-mono text-label uppercase opacity-70">
+                {job.dates}
+              </p>
               <div>
                 <h3 className="mb-2">{job.role}</h3>
-                <p className="mb-2 text-default">{job.description}</p>
-                <p className="text-meta">{job.tags}</p>
+                <p className="mb-2 opacity-80">{job.description}</p>
+                <p className="font-mono text-meta lowercase opacity-70">
+                  {job.tags}
+                </p>
               </div>
             </div>
           </li>
