@@ -4,37 +4,38 @@
  */
 
 import Section from "@/app/components/section";
+import SectionHeading from "../sectionHeading";
 
 export default function AboutExperience() {
   return (
-    <Section>
-      {/* start of experience section */}
-      <div className="flex flex-col md:flex-row">
-        {/* Header of experience section */}
-        <h2 className="mb-4 md:w-1/3">Experience</h2>
+    <Section
+      tone="chalk"
+      className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-14"
+    >
+      {/* Header of experience section */}
+      <SectionHeading eyebrow="// experience">Experience</SectionHeading>
 
-        {/* Container of experience array mapping */}
-        <div className="md:1-2/3">
-          <ul>
-            {/* start of experience array mapping */}
-            {experience.map((job) => (
-              <li
-                key={job.role}
-                className=" mb-4 pb-4 border-b border-grey-300 last:border-b-0"
-              >
-                {/* start of experience item container*/}
-                <div className="flex">
-                  <p className="min-w-[150px] lg:min-w-[250px]">{job.dates}</p>
-                  <div>
-                    <h3 className="mb-2">{job.role}</h3>
-                    <p className="mb-2">{job.description}</p>
-                    <p>{job.tags}</p>
-                  </div>
+      {/* Container of experience array mapping */}
+      <div className="md:1-4/5">
+        <ul>
+          {/* start of experience array mapping */}
+          {experience.map((job) => (
+            <li
+              key={job.role}
+              className=" mb-4 pb-4 border-b border-grey-300 last:border-b-0"
+            >
+              {/* start of experience item container*/}
+              <div className="flex">
+                <p className="min-w-[150px] lg:min-w-[250px]">{job.dates}</p>
+                <div>
+                  <h3 className="mb-2">{job.role}</h3>
+                  <p className="mb-2">{job.description}</p>
+                  <p>{job.tags}</p>
                 </div>
-              </li>
-            ))}
-          </ul>
-        </div>
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
     </Section>
   );

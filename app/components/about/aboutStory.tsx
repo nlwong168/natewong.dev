@@ -4,7 +4,7 @@ import SectionHeading from "../sectionHeading";
 export default function AboutStory() {
   return (
     <Section className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-14">
-      <SectionHeading eyebrow="// about">My story</SectionHeading>
+      <SectionHeading eyebrow="// story">My story</SectionHeading>
       <div className="flex max-w-170 flex-col gap-4">
         <p className="text-lead">
           I’ve been building for the web for over a decade, and I’ve spent just

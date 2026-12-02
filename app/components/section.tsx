@@ -7,7 +7,7 @@ import Container from "@/app/components/container";
 
 type SectionProps = {
   children: React.ReactNode;
-  tone?: "steel" | "carbon";
+  tone?: "steel" | "chalk" | "carbon";
   as?: "section" | "footer";
   className?: string;
   id?: string;
@@ -15,6 +15,7 @@ type SectionProps = {
 
 const tones = {
   steel: "bg-steel text-ink",
+  chalk: "bg-chalk text-ink border-y border-ink/15",
   carbon: "bg-carbon motion-safe:animate-drift text-chalk",
 };
 
