@@ -12,7 +12,7 @@ export default function AboutOtherHalf() {
     <Section>
       <div className="grid gap-8 md:grid-cols-[1fr_2fr] md:items-center md:gap-14">
         <SectionHeading
-          eyebrow="// photographhy"
+          eyebrow="// photography"
           className="mb-6 md:mb-0 md:mr-10"
         >
           The Other Half
