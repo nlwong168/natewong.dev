@@ -23,7 +23,7 @@ export default function AboutHero() {
         <Image
           src={headshot}
           alt="Nate Wong headshot"
-          sizes="(min-width: 768px) 400px, 100vw"
+          sizes="(min-width: 768px) 480px, 100vw"
           className="h-auto w-full max-w-[480px]"
           placeholder="blur"
           priority

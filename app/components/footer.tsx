@@ -1,12 +1,13 @@
 import Section from "@/app/components/section";
-import Eyebrow from "@/app/components/eyebrow";
 import Button from "@/app/components/button";
+import SectionHeading from "./sectionHeading";
 
 export default function Footer() {
   return (
     <Section tone="carbon" as="footer" id="contact">
-      <Eyebrow>// contact</Eyebrow>
-      <h2 className="mt-3">Let's build something.</h2>
+      <SectionHeading eyebrow="// contact">
+        Let's build something
+      </SectionHeading>
       <p className="mt-6 max-w-140 opacity-75">
         I’m looking for frontend roles in Chicago or remote, and I take on a few
         freelance projects at a time.

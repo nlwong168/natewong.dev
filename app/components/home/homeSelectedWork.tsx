@@ -6,7 +6,7 @@
 
 import Link from "next/link";
 import Section from "@/app/components/section";
-import Eyebrow from "@/app/components/eyebrow";
+import SectionHeading from "@/app/components/sectionHeading";
 import WorkCard from "@/app/components/workcard";
 import { work } from "@/content/work";
 
@@ -17,10 +17,7 @@ export default function HomeSelectedWork() {
   return (
     <Section>
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-ink/15 pb-4">
-        <div>
-          <Eyebrow>// selects</Eyebrow>
-          <h2 className="mt-3">Selected work</h2>
-        </div>
+        <SectionHeading eyebrow="// selects">Selected work</SectionHeading>
         <Link
           href="/work"
           className="font-mono text-[13px] hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-6"
