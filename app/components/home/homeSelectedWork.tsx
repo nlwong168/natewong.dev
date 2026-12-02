@@ -1,6 +1,7 @@
 /**
- * Latest work items on the Homepage.
- * One card per work item from the `work` array, newest first.
+ * Selected work items on the Homepage.
+ * Selects 3 featured items from the work.ts content file and displays them in a grid.
+ * Each item is rendered using the WorkCard component.
  */
 
 import Link from "next/link";
@@ -12,7 +13,7 @@ import { work } from "@/content/work";
 /** selects 3 featured items */
 const selected = work.filter((item) => item.featured).slice(0, 3);
 
-export default function HomeLatestWork() {
+export default function HomeSelectedWork() {
   return (
     <Section>
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-ink/15 pb-4">

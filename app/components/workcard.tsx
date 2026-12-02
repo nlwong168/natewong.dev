@@ -1,6 +1,6 @@
 /**
  * WorkCard component for displaying a single work item.
- * Utilized in the HomeLatestWork component to showcase featured work items.
+ * Utilized in the HomeSelectedWork component to showcase featured work items.
  */
 
 import Link from "next/link";
