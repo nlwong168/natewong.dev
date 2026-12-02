@@ -8,21 +8,11 @@ import Button from "@/app/components/button";
 export default function AboutHero() {
   return (
     <Section tone="carbon">
-      <div className="flex gap-12 items-center justify-center flex-wrap md:flex-row-reverse md:flex-nowrap md:justify-between">
-        <Image
-          src={headshot}
-          alt="Nate Wong headshot"
-          sizes="(min-width: 768px) 480px, 100vw"
-          className="h-auto w-full max-w-[480px]"
-          placeholder="blur"
-          priority
-        />
+      <div className="flex gap-12 items-center justify-center flex-wrap md:flex-nowrap md:justify-between">
         <div className="md:max-w-1/2 lg:max-w-2/3">
           <Eyebrow>// about</Eyebrow>
-          <h1 className="mt-3 text-h1">
-            Ten years on the web. Six behind the camera.
-          </h1>
-          <p className="mt-3 max-w-xl">
+          <h1 className="mt-3">Ten years on the web. Six behind the camera.</h1>
+          <p className="mt-6 text-lead max-w-xl">
             I’m a frontend developer in Chicago. I care about websites that load
             fast, read clearly, and feel considered down to the last pixel.
           </p>
@@ -30,6 +20,14 @@ export default function AboutHero() {
             Download resume
           </Button>
         </div>
+        <Image
+          src={headshot}
+          alt="Nate Wong headshot"
+          sizes="(min-width: 768px) 400px, 100vw"
+          className="h-auto w-full max-w-[480px]"
+          placeholder="blur"
+          priority
+        />
       </div>
     </Section>
   );
