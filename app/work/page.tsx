@@ -13,7 +13,7 @@ export default function Work() {
       <PageHeader
         eyebrow="// work"
         header="Work"
-        intro="Client work, personal projects, and notes on what I’m building and learning. Newest first."
+        intro="Client work and personal projects I’ve designed and built."
       />
       <Section>
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

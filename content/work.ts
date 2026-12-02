@@ -6,7 +6,7 @@ export type WorkItem = {
   photo: StaticImageData;
   alt: string;
   slug: string;
-  type: "Case study" | "Project" | "Note";
+  type: "Case study" | "Project";
   title: string;
   date: string;
   summary: string;
