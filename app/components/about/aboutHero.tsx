@@ -26,7 +26,7 @@ export default function AboutHero() {
             I’m a frontend developer in Chicago. I care about websites that load
             fast, read clearly, and feel considered down to the last pixel.
           </p>
-          <Button href="/2026 Nate Wong Resume.pdf" external className="mt-8">
+          <Button href="/2026_Nate_Wong_Resume.pdf" external className="mt-8">
             Download resume
           </Button>
         </div>
