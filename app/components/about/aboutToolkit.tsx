@@ -1,23 +1,23 @@
 import Section from "@/app/components/section";
+import SectionHeading from "@/app/components/sectionHeading";
 
 export default function AboutToolkit() {
   return (
-    <Section>
-      <div className="flex flex-col md:flex-row">
-        <h2 className="mb-4 md:w-1/3">Toolkit</h2>
+    <Section tone="carbon">
+      <SectionHeading eyebrow="// toolkit" className="mb-6">
+        Toolkit
+      </SectionHeading>
 
-        {/* Experience Item Container */}
-        <div className="w-[100%] flex flex-wrap justify-between gap-[12px] md:1-2/3 md:justify-aroiund md:gap-[36px]">
-          {/* Experience Item */}
-
-          {toolkit.map((item) => (
-            <div key={item.type} className="max-w-[240px] justify-evenly">
-              <h3 className="mb-4">{item.type}</h3>
-              <p>{item.name}</p>
-            </div>
-          ))}
+      {/* Experience Item */}
+      {toolkit.map((item) => (
+        <div
+          key={item.type}
+          className="py-4 flex items-center gap-1 border-t border-chalk last:border-b"
+        >
+          <p className="text-accent min-w-[200px]">{item.type}</p>
+          <p>{item.name}</p>
         </div>
-      </div>
+      ))}
     </Section>
   );
 }
