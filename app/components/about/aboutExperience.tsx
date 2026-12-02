@@ -4,7 +4,7 @@
  */
 
 import Section from "@/app/components/section";
-import SectionHeading from "../sectionHeading";
+import SectionHeading from "@/app/components/sectionHeading";
 
 export default function AboutExperience() {
   return (
@@ -16,27 +16,25 @@ export default function AboutExperience() {
       <SectionHeading eyebrow="// experience">Experience</SectionHeading>
 
       {/* Container of experience array mapping */}
-      <div className="md:1-4/5">
-        <ul>
-          {/* start of experience array mapping */}
-          {experience.map((job) => (
-            <li
-              key={job.role}
-              className=" mb-4 pb-4 border-b border-grey-300 last:border-b-0"
-            >
-              {/* start of experience item container*/}
-              <div className="flex">
-                <p className="min-w-[150px] lg:min-w-[250px]">{job.dates}</p>
-                <div>
-                  <h3 className="mb-2">{job.role}</h3>
-                  <p className="mb-2">{job.description}</p>
-                  <p>{job.tags}</p>
-                </div>
+      <ul>
+        {/* start of experience array mapping */}
+        {experience.map((job) => (
+          <li
+            key={job.role}
+            className=" mb-8 pb-8 border-b border-ink/15 last:border-b-0"
+          >
+            {/* start of experience item container*/}
+            <div className="flex flex-wrap flex-col">
+              <p className="mb-2">{job.dates}</p>
+              <div>
+                <h3 className="mb-2">{job.role}</h3>
+                <p className="mb-2 text-default">{job.description}</p>
+                <p className="text-meta">{job.tags}</p>
               </div>
-            </li>
-          ))}
-        </ul>
-      </div>
+            </div>
+          </li>
+        ))}
+      </ul>
     </Section>
   );
 }
