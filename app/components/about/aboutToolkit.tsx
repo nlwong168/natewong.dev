@@ -12,9 +12,11 @@ export default function AboutToolkit() {
       {toolkit.map((item) => (
         <div
           key={item.type}
-          className="py-4 flex items-center gap-1 border-t border-chalk last:border-b"
+          className="py-4 flex items-center gap-1 border-t border-chalk/15 last:border-b"
         >
-          <p className="text-accent min-w-[200px]">{item.type}</p>
+          <p className="text-accent font-mono text-meta uppercase min-w-[100px] md:min-w-[200px]">
+            {item.type}
+          </p>
           <p>{item.name}</p>
         </div>
       ))}
@@ -24,19 +26,19 @@ export default function AboutToolkit() {
 
 const toolkit = [
   {
-    type: "// frontend",
-    name: " React · Next.js · TailwindCSS · TypeScript · JavaScript · HTML · CSS",
+    type: "frontend",
+    name: "React · Next.js · TailwindCSS · TypeScript · JavaScript · HTML · CSS",
   },
   {
-    type: "// styling",
+    type: "styling",
     name: "CSS · SCSS · Bootstrap · TailwindCSS",
   },
   {
-    type: "// styling 1",
+    type: "styling 1",
     name: "CSS · SCSS · Bootstrap · TailwindCSS",
   },
   {
-    type: "// styling 2",
+    type: "styling 2",
     name: "CSS · SCSS · Bootstrap · TailwindCSS",
   },
 ];
