@@ -11,6 +11,7 @@ export type WorkItem = {
   date: string;
   summary: string;
   tags: string[];
+  featured?: boolean;
 };
 
 // The Work
@@ -26,6 +27,7 @@ export const work: WorkItem[] = [
     summary:
       "A small-business redesign in WordPress, plus a performance audit.",
     tags: ["WordPress", "Bricks", "Performance"],
+    featured: true,
   },
   // Another Example project
   {
@@ -37,6 +39,7 @@ export const work: WorkItem[] = [
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
     tags: ["WordPress", "ACF", "Bootstrap", "JavaScript"],
+    featured: true,
   },
   {
     photo: nwpEx1,
@@ -47,6 +50,7 @@ export const work: WorkItem[] = [
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
     tags: ["WordPress", "ACF", "Bootstrap", "JavaScript"],
+    featured: true,
   },
   {
     photo: nwpEx1,
@@ -57,6 +61,7 @@ export const work: WorkItem[] = [
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
     tags: ["WordPress", "ACF", "Bootstrap", "JavaScript"],
+    featured: false,
   },
   {
     photo: nwpEx1,
@@ -67,5 +72,6 @@ export const work: WorkItem[] = [
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
     tags: ["WordPress", "ACF", "Bootstrap", "JavaScript"],
+    featured: false,
   },
 ];

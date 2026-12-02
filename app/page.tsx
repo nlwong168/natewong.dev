@@ -1,11 +1,11 @@
 import HomeHero from "./components/home/homeHero";
-import HomeLatestWork from "./components/home/homeLatestWork";
+import HomeSelectedWork from "./components/home/homeSelectedWork";
 
 export default function Home() {
   return (
     <main>
       <HomeHero />
-      <HomeLatestWork />
+      <HomeSelectedWork />
     </main>
   );
 }

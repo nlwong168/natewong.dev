@@ -7,6 +7,7 @@
 
   --color-carbon: #15171a; /* Dark Sections with texture */
   --color-accent: #ff7a45; /* Primary Buttons and high lights */
+  --color-accent-ink: #b8420e; /* Orange for small text, readable on chalk/steel */
   --color-ink: #16181c; /* Text on steel and status bars */
   --color-steel: #e3e4e6; /* Light page background */
   --color-chalk: #ededea; /* Text on carbon and Cards on steel backgrounds */
