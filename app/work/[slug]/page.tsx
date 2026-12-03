@@ -55,6 +55,21 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
         intro={item.summary}
         back={{ href: "/work", label: "all work" }}
       >
+        {/* NEW: personal projects get their links up top */}
+        {item.type === "Personal Project" && (item.codeUrl || item.liveUrl) && (
+          <div className="mt-8 flex flex-wrap gap-3">
+            {item.codeUrl && (
+              <Button href={item.codeUrl} external>
+                View the code
+              </Button>
+            )}
+            {item.liveUrl && (
+              <Button href={item.liveUrl} variant="secondary" external>
+                Live site
+              </Button>
+            )}
+          </div>
+        )}
         {item.details && (
           <dl className="mt-10 grid grid-cols-2 gap-5 border-t border-chalk/15 pt-5 font-mono text-sm md:grid-cols-4">
             {item.details.map((detail) => (
@@ -80,6 +95,37 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
           />
         </div>
       </Container>
+      {item.overview && (
+        <Section className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-14">
+          <SectionHeading eyebrow="// overview">What it is</SectionHeading>
+          <div className="flex max-w-170 flex-col gap-4">
+            {item.overview.map((paragraph, i) => (
+              <p key={i} className={i === 0 ? "text-lead" : "opacity-80"}>
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </Section>
+      )}
+      {item.highlights && (
+        <Section tone="chalk">
+          <SectionHeading eyebrow="// highlights">What I built</SectionHeading>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {item.highlights.map((highlight, i) => (
+              <li
+                key={highlight.title}
+                className="flex flex-col gap-2 border border-ink/15 bg-steel p-5.5"
+              >
+                <span className="font-mono text-meta text-accent-ink">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3>{highlight.title}</h3>
+                <p className="text-small opacity-80">{highlight.text}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
       {item.problem && (
         <Section className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-14">
           <SectionHeading eyebrow="// problem">The problem</SectionHeading>
