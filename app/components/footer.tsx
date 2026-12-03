@@ -53,7 +53,7 @@ const links: FooterLink[] = [
     external: true,
   },
   {
-    name: "Github",
+    name: "GitHub",
     link: "https://github.com/nlwong168",
     variant: "secondary",
     external: true,
