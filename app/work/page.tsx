@@ -1,5 +1,6 @@
 import PageHeader from "@/app/components/pageHeader";
 import WorkGrid from "../components/work/workGrid";
+import { work } from "@/content/work";
 
 export const metadata = {
   title: "Work · Nate Wong",
@@ -13,7 +14,7 @@ export default function Work() {
         header="Work"
         intro="Client work and personal projects I’ve designed and built."
       />
-      <WorkGrid />
+      <WorkGrid items={work} />
     </main>
   );
 }

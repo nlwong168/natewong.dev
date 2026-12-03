@@ -1,12 +1,16 @@
 import Section from "@/app/components/section";
 import WorkCard from "@/app/components/workcard";
-import { work } from "@/content/work";
+import type { WorkItem } from "@/content/work";
 
-export default function WorkGrid() {
+type WorkGridProps = {
+  items: WorkItem[];
+};
+
+export default function WorkGrid({ items }: WorkGridProps) {
   return (
     <Section>
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {work.map((item) => (
+        {items.map((item) => (
           <li key={item.slug}>
             <WorkCard item={item} />
           </li>
