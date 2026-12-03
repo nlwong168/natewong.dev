@@ -39,7 +39,12 @@ export default function WorkGrid({ items }: WorkGridProps) {
               {f.label}
             </button>
           ))}
-          <p className="font-mono text-xs">Selected: {active}</p>
+          <p
+            aria-live="polite"
+            className="ml-auto font-mono text-xs opacity-70"
+          >
+            {shown.length} {shown.length === 1 ? "item" : "items"}
+          </p>{" "}
         </Container>
       </div>
 
