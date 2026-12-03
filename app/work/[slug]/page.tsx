@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Button from "@/app/components/button";
@@ -7,6 +8,21 @@ import Section from "@/app/components/section";
 import SectionHeading from "@/app/components/sectionHeading";
 import PageHeader from "@/app/components/pageHeader";
 import { work } from "@/content/work";
+
+/** Sets the browser tab title and search description for each project. */
+export async function generateMetadata({
+  params,
+}: WorkPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const item = work.find((w) => w.slug === slug);
+
+  if (!item) return {}; // no match: the page itself will 404
+
+  return {
+    title: `${item.title} · Nate Wong`,
+    description: item.summary,
+  };
+}
 
 type WorkPageProps = {
   params: Promise<{ slug: string }>;
@@ -111,6 +127,26 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
             {item.outcome && <p className="opacity-80">{item.outcome}</p>}
           </div>
         </Section>
+      )}
+      {item.screenshots && (
+        <Container className="pt-16 md:pt-24">
+          <div className="grid gap-6 md:grid-cols-2">
+            {item.screenshots.map((shot) => (
+              <div
+                key={shot.alt}
+                className="relative aspect-video overflow-hidden border border-ink/15"
+              >
+                <Image
+                  src={shot.src}
+                  alt={shot.alt}
+                  fill
+                  sizes="(min-width: 768px) 560px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+        </Container>
       )}
       {item.testimonial && (
         <Container className="pt-16 md:pt-24">
