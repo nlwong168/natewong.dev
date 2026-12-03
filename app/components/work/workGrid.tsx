@@ -14,8 +14,8 @@ type Filter = "All" | WorkItem["type"];
 
 const filters: { label: string; value: Filter }[] = [
   { label: "All", value: "All" },
-  { label: "Case study", value: "Case study" },
-  { label: "Project", value: "Project" },
+  { label: "Client Work", value: "Client Work" },
+  { label: "Personal Project", value: "Personal Project" },
 ];
 
 export default function WorkGrid({ items }: WorkGridProps) {
