@@ -10,14 +10,20 @@ type WorkGridProps = {
   items: WorkItem[];
 };
 
-const filters = [
-  { label: "All", value: "all" },
-  { label: "Case Study", value: "Case Study" },
+type Filter = "All" | WorkItem["type"];
+
+const filters: { label: string; value: Filter }[] = [
+  { label: "All", value: "All" },
+  { label: "Case study", value: "Case study" },
   { label: "Projects", value: "Projects" },
 ];
 
 export default function WorkGrid({ items }: WorkGridProps) {
-  const [active, setActive] = useState("All");
+  const [active, setActive] = useState<Filter>("All");
+
+  const shown =
+    active === "All" ? items : items.filter((item) => item.type === active);
+
   return (
     <>
       <div className="border-b border-ink/15">
@@ -38,7 +44,7 @@ export default function WorkGrid({ items }: WorkGridProps) {
 
       <Section>
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((item) => (
+          {shown.map((item) => (
             <li key={item.slug}>
               <WorkCard item={item} />
             </li>
