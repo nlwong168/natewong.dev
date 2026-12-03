@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Section from "@/app/components/section";
 import Container from "@/app/components/container";
 import WorkCard from "@/app/components/workcard";
@@ -9,11 +12,12 @@ type WorkGridProps = {
 
 const filters = [
   { label: "All", value: "all" },
-  { label: "Case Study", value: "case-study" },
-  { label: "Projects", value: "projects" },
+  { label: "Case Study", value: "Case Study" },
+  { label: "Projects", value: "Projects" },
 ];
 
 export default function WorkGrid({ items }: WorkGridProps) {
+  const [active, setActive] = useState("All");
   return (
     <>
       <div className="border-b border-ink/15">
@@ -22,11 +26,13 @@ export default function WorkGrid({ items }: WorkGridProps) {
             <button
               key={f.value}
               type="button"
+              onClick={() => setActive(f.value)}
               className="h-10 border border-ink/15 px-4 font-mono text-xs"
             >
               {f.label}
             </button>
           ))}
+          <p className="font-mono text-xs">Selected: {active}</p>
         </Container>
       </div>
 

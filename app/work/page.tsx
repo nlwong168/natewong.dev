@@ -1,5 +1,5 @@
 import PageHeader from "@/app/components/pageHeader";
-import WorkGrid from "../components/work/workGrid";
+import WorkGrid from "@/app/components/work/workGrid";
 import { work } from "@/content/work";
 
 export const metadata = {
