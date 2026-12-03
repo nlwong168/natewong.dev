@@ -15,7 +15,7 @@ type Filter = "All" | WorkItem["type"];
 const filters: { label: string; value: Filter }[] = [
   { label: "All", value: "All" },
   { label: "Case study", value: "Case study" },
-  { label: "Projects", value: "Projects" },
+  { label: "Project", value: "Project" },
 ];
 
 export default function WorkGrid({ items }: WorkGridProps) {
@@ -33,7 +33,8 @@ export default function WorkGrid({ items }: WorkGridProps) {
               key={f.value}
               type="button"
               onClick={() => setActive(f.value)}
-              className="h-10 border border-ink/15 px-4 font-mono text-xs"
+              aria-pressed={active === f.value}
+              className="h-10 border border-ink/15 px-4 font-mono text-xs transition-colors hover:border-ink/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-chalk"
             >
               {f.label}
             </button>

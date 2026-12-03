@@ -6,7 +6,7 @@ export type WorkItem = {
   photo: StaticImageData;
   alt: string;
   slug: string;
-  type: "Case study" | "Projects";
+  type: "Case study" | "Project";
   title: string;
   date: string;
   summary: string;
@@ -34,7 +34,7 @@ export const work: WorkItem[] = [
     photo: nwpEx1,
     alt: "test image",
     slug: "property-listing-site",
-    type: "Projects",
+    type: "Project",
     title: "A property listing site, built with WordPress",
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
@@ -45,7 +45,7 @@ export const work: WorkItem[] = [
     photo: nwpEx1,
     alt: "test image",
     slug: "property-listing-site2",
-    type: "Projects",
+    type: "Project",
     title: "A property listing site, built with WordPress",
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
@@ -56,7 +56,7 @@ export const work: WorkItem[] = [
     photo: nwpEx1,
     alt: "test image",
     slug: "property-listing-site3",
-    type: "Projects",
+    type: "Project",
     title: "A property listing site, built with WordPress",
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
@@ -67,7 +67,7 @@ export const work: WorkItem[] = [
     photo: nwpEx1,
     alt: "test image",
     slug: "property-listing-site4",
-    type: "Projects",
+    type: "Project",
     title: "A property listing site, built with WordPress",
     date: "2026-11-25",
     summary: "Custom post types, ACF fields, and a JavaScript filter.",
