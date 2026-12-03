@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import Button from "@/app/components/button";
 import { notFound } from "next/navigation";
 import Container from "@/app/components/container";
 import Section from "@/app/components/section";
@@ -19,11 +21,15 @@ export function generateStaticParams() {
 export default async function WorkItemPage({ params }: WorkPageProps) {
   const { slug } = await params;
 
-  // Find the work item whose slug matches the URL
-  const item = work.find((w) => w.slug === slug);
+  // Find the item's position in the list, then the item itself
+  const index = work.findIndex((w) => w.slug === slug);
+  const item = work[index];
 
   // No match (a typo'd URL, say): show the 404 page
   if (!item) notFound();
+
+  //the next item in the list (wraps back to the first after the last)
+  const next = work[(index + 1) % work.length];
 
   return (
     <main>
@@ -106,6 +112,56 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
           </div>
         </Section>
       )}
+      {item.testimonial && (
+        <Container className="pt-16 md:pt-24">
+          <figure className="border-y border-ink/15 py-10">
+            <blockquote className="max-w-205 text-[1.75rem] leading-snug tracking-tight">
+              <span className="text-accent-ink">“</span>
+              {item.testimonial.quote}
+              <span className="text-accent-ink">”</span>
+            </blockquote>
+            <figcaption className="mt-4 font-mono text-label uppercase opacity-70">
+              {item.testimonial.name}
+            </figcaption>
+          </figure>
+        </Container>
+      )}
+      {item.learned && (
+        <Section className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-14">
+          <SectionHeading eyebrow="// takeaways">What I learned</SectionHeading>
+          <p className="max-w-170 opacity-80">{item.learned}</p>
+        </Section>
+      )}
+      <div className="border-t border-ink/15">
+        <Container className="flex flex-wrap items-center justify-between gap-6 py-10">
+          <div className="flex flex-wrap gap-3">
+            {item.liveUrl && (
+              <Button href={item.liveUrl} variant="secondary" external>
+                Visit the live site
+              </Button>
+            )}
+            {item.codeUrl && (
+              <Button href={item.codeUrl} variant="secondary" external>
+                View the code
+              </Button>
+            )}
+          </div>
+
+          {next.slug !== item.slug && (
+            <Link
+              href={`/work/${next.slug}`}
+              className="group ml-auto text-right"
+            >
+              <span className="block font-mono text-label uppercase opacity-60">
+                // next
+              </span>
+              <span className="mt-1 block text-h3 group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-4">
+                {next.title} →
+              </span>
+            </Link>
+          )}
+        </Container>
+      </div>
     </main>
   );
 }

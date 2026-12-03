@@ -76,7 +76,7 @@ export const work: WorkItem[] = [
       "[The new site now scores XX on Google PageSpeed for mobile, with images about X× smaller.]",
     learned:
       "[What surprised you, what you’d do differently, what you’d build next.]",
-    testimonial: { quote: "…", name: "…" },
+    testimonial: { quote: "This is a quote", name: "Nate Wong" },
   },
 
   // Another Example project
