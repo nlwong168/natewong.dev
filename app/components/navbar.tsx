@@ -13,8 +13,8 @@ export default function Navbar() {
           aria-label="Main"
           className="flex flex-wrap items-center gap-6 font-mono text-[13px]"
         >
-          <Link href="/work">// work</Link>
-          <Link href="/about">// about</Link>
+          <Link href="/work">{"// work"}</Link>
+          <Link href="/about">{"// about"}</Link>
           <a
             href="/2026_Nate_Wong_Resume.pdf"
             target="_blank"

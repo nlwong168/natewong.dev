@@ -235,7 +235,7 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
               className="group ml-auto text-right"
             >
               <span className="block font-mono text-label uppercase opacity-60">
-                // next
+                {"// next"}
               </span>
               <span className="mt-1 block text-h3 group-hover:underline group-hover:decoration-accent group-hover:decoration-2 group-hover:underline-offset-4">
                 {next.title} →

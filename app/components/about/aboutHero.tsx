@@ -10,7 +10,7 @@ export default function AboutHero() {
     <Section tone="carbon">
       <div className="flex gap-12 items-center justify-center flex-wrap md:flex-nowrap md:justify-between">
         <div className="md:max-w-1/2 lg:max-w-2/3">
-          <Eyebrow>// about</Eyebrow>
+          <Eyebrow>{"// about"}</Eyebrow>
           <h1 className="mt-3">Ten years on the web. Six behind the camera.</h1>
           <p className="mt-6 text-lead max-w-xl">
             I’m a frontend developer in Chicago. I care about websites that load

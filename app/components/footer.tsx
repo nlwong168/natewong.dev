@@ -5,8 +5,8 @@ import SectionHeading from "./sectionHeading";
 export default function Footer() {
   return (
     <Section tone="carbon" as="footer" id="contact">
-      <SectionHeading eyebrow="// contact">
-        Let's build something
+      <SectionHeading eyebrow={"// contact"}>
+        Let’s build something
       </SectionHeading>
       <p className="mt-6 max-w-140 opacity-75">
         I’m looking for frontend roles in Chicago or remote, and I take on a few
