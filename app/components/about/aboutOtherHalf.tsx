@@ -15,7 +15,7 @@ export default function AboutOtherHalf() {
           eyebrow="// photography"
           className="mb-6 md:mb-0 md:mr-10"
         >
-          The Other Half
+          Behind the lens
         </SectionHeading>
 
         {/* Image Gallery & Text Container*/}
@@ -42,7 +42,9 @@ export default function AboutOtherHalf() {
           {/* Image Gallery Text */}
           <div className="flex flex-col gap-3">
             <p className="opacity-80">
-              I also shoot headshots, portraits, and real estate in Chicago.
+              Outside of code, I shoot headshots, portraits, events, and real
+              estate around Chicago. It keeps my eye sharp and gets me out from
+              behind a screen.
             </p>
             <Link
               href="https://www.natewongphotography.com/"
@@ -50,7 +52,7 @@ export default function AboutOtherHalf() {
               rel="noopener noreferrer"
               className="font-mono text-[13px] hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-6"
             >
-              see my photography <span aria-hidden="true">↗</span>{" "}
+              See my photography <span aria-hidden="true">↗</span>{" "}
             </Link>
           </div>
         </div>

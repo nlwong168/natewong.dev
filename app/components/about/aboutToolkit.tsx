@@ -27,18 +27,22 @@ export default function AboutToolkit() {
 const toolkit = [
   {
     type: "frontend",
-    name: "React · Next.js · TailwindCSS · TypeScript · JavaScript · HTML · CSS",
+    name: "HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js",
   },
   {
-    type: "styling",
-    name: "CSS · SCSS · Bootstrap · TailwindCSS",
+    type: "styling & ui",
+    name: "Tailwind CSS · SCSS/Sass · Bootstrap",
   },
   {
-    type: "styling 1",
-    name: "CSS · SCSS · Bootstrap · TailwindCSS",
+    type: "CMS & PLATFORMS",
+    name: "WordPress · PHP · Advanced Custom Fields · Bricks",
   },
   {
-    type: "styling 2",
-    name: "CSS · SCSS · Bootstrap · TailwindCSS",
+    type: "DESIGN & PHOTO",
+    name: "Figma · Lightroom Classic · Photoshop",
+  },
+  {
+    type: "DEV & WORKFLOW",
+    name: "Git · Bitbucket · GitHub · Docker · AWS · Jira",
   },
 ];

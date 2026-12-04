@@ -6,11 +6,11 @@ export default function Footer() {
   return (
     <Section tone="carbon" as="footer" id="contact">
       <SectionHeading eyebrow={"// contact"}>
-        Let’s build something
+        Let’s build something together.
       </SectionHeading>
       <p className="mt-6 max-w-140 opacity-75">
-        I’m looking for frontend roles in Chicago or remote, and I take on a few
-        freelance projects at a time.
+        I’m currently looking for frontend roles in Chicago or remote, and I
+        also take on select freelance projects. Reach out anytime.
       </p>
       <p className="mt-4 font-mono text-sm opacity-75">nlwong168@gmail.com</p>
       <div className="mt-8 flex flex-wrap gap-3">
