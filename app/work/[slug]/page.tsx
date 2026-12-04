@@ -186,7 +186,7 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
                   alt={shot.alt}
                   fill
                   sizes="(min-width: 768px) 560px, 100vw"
-                  className="object-cover"
+                  className={`object-cover object-top ${shot.scroll ? "motion-safe:animate-browse" : ""}`}
                 />
               </div>
             ))}

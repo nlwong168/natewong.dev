@@ -1,0 +1,62 @@
+import type { WorkItem } from "../types";
+
+import desktopImage from "./SI_desktop.png";
+import desktopScroll from "./SI_desktopScroll.png";
+import mobileScroll from "./SI_mobileScroll.png";
+
+export const sugarsInternational: WorkItem = {
+  // Details for the Work Card
+  photo: desktopImage,
+  alt: "test image",
+  slug: "sugars-international",
+  type: "Client Work",
+  title: "Sugars International: a fresh look and tighter structure",
+  date: "2026-11-20",
+  summary:
+    "A full-site WordPress redesign built in Bricks Builder with updated consultants and blog features.",
+  tags: ["WordPress", "Bricks", "Web Design"],
+  featured: true,
+
+  // Details for the Work Page
+  details: [
+    { label: "Role", value: "Web Design & Development" },
+    { label: "Client", value: "Sugars International, LLC" },
+    { label: "Stack", value: "WordPress · Bricks Builder" },
+    { label: "Year", value: "2026" },
+  ],
+  liveUrl: "https://sugarsonline.com",
+  problem: [
+    "Sugars International wanted a fresh, more polished look for sugarsonline.com through a full-site facelift that also streamlined how content was organized.",
+    "[They started with around a dozen pages and decided to tighten the whole site down to five, putting more weight on the homepage while giving the consultants and blog sections the heaviest lift with fresh styling and new functionality.]",
+  ],
+  process: [
+    "I worked from an agreed reference design and translated it into their existing WordPress setup using Bricks Builder. Along the way, the site shifted from roughly twelve pages to five, which meant refreshing the entire site, packing key information cleanly into the homepage, and building out updated styling and new functionality for the consultants and blog areas.",
+  ],
+  steps: [
+    {
+      title: "Platform, Scope & Functionality Check:",
+      text: "Reviewed the reference design and confirmed requested functionality against WordPress and Bricks Builder so we had a clear plan before building.",
+    },
+    {
+      title: "Base Structure & Homepage Build:",
+      text: "Set up the base theme styles, reusable sections, and a fuller homepage to carry more of the core story across the streamlined five-page structure.",
+    },
+    {
+      title: "Internal Pages, Consultants & Blog:",
+      text: "Built out the remaining internal pages following the style guide and reference design, giving extra focus to the consultants and blog sections to match their requested functionality and specs.",
+    },
+    {
+      title: "Client Revisions & Launch Prep:",
+      text: "Worked through a few rounds of client revisions, optimized image assets for the web, and wrapped up staging review for launch.",
+    },
+  ],
+  screenshots: [
+    { src: desktopScroll, alt: "Screenshot 2", scroll: true },
+    { src: mobileScroll, alt: "Screenshot 3", scroll: true },
+  ],
+  outcome:
+    "The redesigned site is live at sugarsonline.com with a cleaner, more cohesive look built inside Bricks Builder.",
+  learned:
+    "This was also my first time working with Bricks Builder, and it was a great reminder of how much fun it is to pick up a new tool on a real project. Having a clear reference design and defined scope upfront made it easy to focus on learning the builder and shipping clean layouts without second guessing the plan.",
+  //testimonial: { quote: "This is a quote", name: "Nate Wong" },
+};

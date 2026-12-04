@@ -67,6 +67,35 @@
       background-position: 100% 50%;
     }
   }
+
+  /* Work page scrolling for work images */
+  --animate-browse: browse 24s ease-in-out infinite;
+
+  @keyframes browse {
+    0%,
+    8% {
+      object-position: 50% 0%;
+    } /* start at the top, read for a moment */
+    20%,
+    28% {
+      object-position: 50% 25%;
+    } /* scroll a bit, pause */
+    40%,
+    48% {
+      object-position: 50% 50%;
+    } /* scroll a bit, pause */
+    60%,
+    68% {
+      object-position: 50% 75%;
+    } /* scroll a bit, pause */
+    80%,
+    88% {
+      object-position: 50% 100%;
+    } /* reach the bottom, pause */
+    100% {
+      object-position: 50% 0%;
+    } /* glide back to the top, repeat */
+  }
 }
 
 :root {
