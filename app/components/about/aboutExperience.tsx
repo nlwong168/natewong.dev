@@ -93,12 +93,12 @@ const experience: ExperienceItem[] = [
           "Led a team of frontend developers and contractors supporting 6,000+ live dealership websites, 27 OEM brand templates, and 20 to 50 complex monthly launches.",
       },
       {
-        title: "Web Development Supervisor (2018 – 2023)",
+        title: "Web Development Supervisor (2019 – 2023)",
         description:
           "Oversaw daily production workflows, mentored frontend developers, and kept high-volume site launches running on schedule.",
       },
       {
-        title: "Frontend Web Developer (2015 – 2018)",
+        title: "Frontend Web Developer (2015 – 2019)",
         description:
           "Built and launched custom, responsive dealership websites and reusable UI components used across hundreds of dealerships nationwide.",
       },

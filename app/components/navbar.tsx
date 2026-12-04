@@ -16,7 +16,7 @@ export default function Navbar() {
           <Link href="/work">{"// work"}</Link>
           <Link href="/about">{"// about"}</Link>
           <a
-            href="/2026_Nate_Wong_Resume.pdf"
+            href="/Nate_Wong_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium underline decoration-accent decoration-2 underline-offset-6"

@@ -20,7 +20,7 @@ export default function AboutHero() {
             me, good frontend work comes down to everyday usability, clear
             layout, and sweating the small details.
           </p>
-          <Button href="/2026_Nate_Wong_Resume.pdf" external className="mt-8">
+          <Button href="/Nate_Wong_Resume.pdf" external className="mt-8">
             Download resume
           </Button>
         </div>
