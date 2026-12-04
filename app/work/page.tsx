@@ -12,7 +12,7 @@ export default function Work() {
       <PageHeader
         eyebrow="// work"
         header="Work"
-        intro="Client work and personal projects I’ve designed and built."
+        intro="A mix of client websites, frontend builds, and personal projects."
       />
       <WorkGrid items={work} />
     </main>

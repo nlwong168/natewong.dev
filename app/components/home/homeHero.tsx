@@ -25,9 +25,8 @@ export default function HomeHero() {
           {/** Sub Hero content */}
           <div className="md:max-w-2/3 lg:max-w-1/2">
             <p className="mb-4">
-              I’m a frontend developer who spent six years behind a camera. I
-              build websites that load fast and feel considered down to the last
-              pixel.
+              Frontend developer with a photographer’s eye. I build clean,
+              responsive websites that feel natural to use.
             </p>
             <div className="flex gap-4 border-b-1 border-chalk pb-8">
               <Button href="/work">View my work</Button>
@@ -63,15 +62,15 @@ const accolades = [
     data: "10+ yrs",
   },
   {
-    title: "CAMERA",
-    data: "6 yrs",
-  },
-  {
     title: "PREVIOUSLY",
-    data: "CARS.COM",
+    data: "CARS COMMERCE",
   },
   {
-    title: "COUNTRIES",
-    data: "10",
+    title: "SITES SUPPORTED",
+    data: "6,000+",
+  },
+  {
+    title: "BRAND TEMPLATES",
+    data: "27",
   },
 ];

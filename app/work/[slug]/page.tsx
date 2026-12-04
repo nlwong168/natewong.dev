@@ -55,7 +55,6 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
         intro={item.summary}
         back={{ href: "/work", label: "all work" }}
       >
-        {/* NEW: personal projects get their links up top */}
         {item.type === "Personal Project" && (item.codeUrl || item.liveUrl) && (
           <div className="mt-8 flex flex-wrap gap-3">
             {item.codeUrl && (
