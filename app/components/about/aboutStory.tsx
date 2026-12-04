@@ -7,23 +7,33 @@ export default function AboutStory() {
       <SectionHeading eyebrow="// story">My story</SectionHeading>
       <div className="flex max-w-170 flex-col gap-4">
         <p className="text-lead">
-          I’ve been building for the web for over a decade, and I’ve spent just
-          as long learning to see like a photographer.
+          I originally got into web development because I wanted to help make
+          the internet a better-looking, more creative place.
         </p>
         <p className="opacity-80">
-          I started out writing HTML, CSS, PHP, and JavaScript, then worked as a
-          frontend developer and later web manager at Cars.com, where I learned
-          how real teams ship and maintain big sites.
+          Growing up, I loved the arts, especially painting, music, and
+          photography. Studying computer science at NIU (Go Huskies!) gave me
+          the technical foundation to build things, and picking up a camera
+          around the same time taught me how to pay close attention to framing,
+          light, and small visual details. After college, I spent ten years at
+          Dealer Inspire, growing from a frontend developer into leading a team
+          across thousands of live sites and brand templates.
         </p>
         <p className="opacity-80">
-          My photography started during the Disney College Program at
-          Disneyland, and I’ve trained in portraiture ever since. It taught me
-          to notice what people feel before they see it: spacing, light, rhythm.
-          I bring that to every interface I build.
+          One of my favorite parts of the job is talking with people and turning
+          their ideas into something real. As nerdy as it sounds, I genuinely
+          love discovery calls. Digging into what isn't working, solving the
+          puzzle, and building an interface that feels right to use never gets
+          old.
         </p>
         <p className="opacity-80">
-          Today I run Wong Media, a small photo and web studio, and I’m
-          sharpening my React and Next.js skills one shipped project at a time.
+          When I’m not writing code or out with my camera, you can usually find
+          me eating my way around Chicago with my husband, cooking at home with
+          a glass of wine, playing video games, or catching up on way too much
+          reality TV. If you’re looking for a frontend developer who cares
+          deeply about craft, communicates openly, and sweats the details, let’s
+          chat. Reach out anytime to grab a coffee in Chicago or jump on a video
+          call!
         </p>
       </div>
     </Section>

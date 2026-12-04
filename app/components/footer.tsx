@@ -12,13 +12,14 @@ export default function Footer() {
         I’m looking for frontend roles in Chicago or remote, and I take on a few
         freelance projects at a time.
       </p>
+      <p className="mt-4 font-mono text-sm opacity-75">nlwong168@gmail.com</p>
       <div className="mt-8 flex flex-wrap gap-3">
         {/** Footer Links */}
         {links.map((link) => (
           <Button
             key={link.name}
             href={link.link}
-            external
+            external={link.external}
             variant={link.variant}
           >
             {link.name}
