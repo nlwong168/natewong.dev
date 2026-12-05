@@ -26,7 +26,7 @@ export const sugarsInternational: WorkItem = {
   ],
   liveUrl: "https://sugarsonline.com",
   problem: [
-    "Sugars International wanted a fresh, more polished look for sugarsonline.com through a full-site facelift that also streamlined how content was organized.",
+    "Sugars International builds process modeling and simulation software for the sugar industry, along with the engineering support behind it. They wanted a fresh, more polished look for sugarsonline.com: a full-site facelift that also streamlined how their content was organized.",
     "They started with around a dozen pages and decided to tighten the whole site down to five, putting more weight on the homepage while giving the consultants and blog sections the heaviest lift with fresh styling and new functionality.",
   ],
   process: [
