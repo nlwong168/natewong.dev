@@ -18,7 +18,7 @@ export default function HomeHero() {
           />
         </div> */}
         <div className="flex flex-col justify-center md:order-first">
-          <Eyebrow>// NATE WONG · CHICAGO</Eyebrow>
+          <Eyebrow>// nate wong · chicago</Eyebrow>
           <h1 className="mt-4 mb-4 text-display">
             Clean code. <span className="text-accent">Sharp</span> frames.
           </h1>
@@ -58,8 +58,8 @@ const accolades = [
     data: "10+ yrs",
   },
   {
-    title: "10 YEARS AT",
-    data: "DEALER INSPIRE/ CARS COMMERCE",
+    title: "LAST EMPLOYER",
+    data: "DEALER INSPIRE / CARS COMMERCE",
   },
   {
     title: "LIVE SITES MY TEAM SUPPORTED",

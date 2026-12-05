@@ -88,7 +88,7 @@ const experience: ExperienceItem[] = [
     company: "Dealer Inspire / Cars Commerce",
     roles: [
       {
-        title: "Manager, Web Developer (2025 – 2026)",
+        title: "Manager, Web Development (2025 – 2026)",
         description:
           "Led a team of frontend developers and contractors supporting 6,000+ live dealership websites, 27 OEM brand templates, and 20 to 50 complex monthly launches.",
       },

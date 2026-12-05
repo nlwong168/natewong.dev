@@ -9,7 +9,7 @@ export default function Footer() {
         Let’s build something together.
       </SectionHeading>
       <p className="mt-6 max-w-140 opacity-75">
-        Hiring a frontend developer, or need a site for your business? I'd love
+        Hiring a frontend developer, or need a site for your business? I’d love
         to hear from you.
       </p>
       <p className="mt-4 font-mono text-sm opacity-75">nlwong168@gmail.com</p>
@@ -27,7 +27,7 @@ export default function Footer() {
         ))}
       </div>
       <div className="mt-12 flex flex-wrap justify-between gap-3 border-t border-chalk/15 pt-5 font-mono text-meta opacity-60">
-        <span>© 2026 Nate · Wong Wong Media LLC · Chicago</span>
+        <span>© 2026 Nate Wong · Wong Media LLC · Chicago</span>
       </div>
     </Section>
   );

@@ -21,7 +21,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="font-medium underline decoration-accent decoration-2 underline-offset-6"
           >
-            resume<span aria-hidden="true">↗</span>
+            resume <span aria-hidden="true">↗</span>
           </a>
         </nav>
       </Container>
