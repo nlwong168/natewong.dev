@@ -18,7 +18,7 @@ export default function HomeHero() {
           />
         </div> */}
         <div className="flex flex-col justify-center md:order-first">
-          <Eyebrow>// nate wong · chicago</Eyebrow>
+          <Eyebrow>{"// nate wong · chicago"}</Eyebrow>
           <h1 className="mt-4 mb-4 text-display">
             Clean code. <span className="text-accent">Sharp</span> frames.
           </h1>

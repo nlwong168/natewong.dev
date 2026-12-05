@@ -34,19 +34,19 @@ export const sugarsInternational: WorkItem = {
   ],
   steps: [
     {
-      title: "Platform, Scope & Functionality Check",
+      title: "Platform, scope & functionality check",
       text: "Reviewed the reference design and confirmed requested functionality against WordPress and Bricks Builder so we had a clear plan before building.",
     },
     {
-      title: "Base Structure & Homepage Build",
+      title: "Base structure & homepage build",
       text: "Set up the base theme styles, reusable sections, and a fuller homepage to carry more of the core story across the streamlined five-page structure.",
     },
     {
-      title: "Internal Pages, Consultants & Blog",
+      title: "Internal pages, consultants & blog",
       text: "Built out the remaining internal pages following the style guide and reference design, giving extra focus to the consultants and blog sections to match their requested functionality and specs.",
     },
     {
-      title: "Client Revisions & Launch Prep",
+      title: "Client revisions & launch prep",
       text: "Worked through a few rounds of client revisions, optimized image assets for the web, and wrapped up staging review for launch.",
     },
   ],
