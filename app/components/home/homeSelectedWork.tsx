@@ -17,7 +17,7 @@ export default function HomeSelectedWork() {
   return (
     <Section>
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-ink/15 pb-4">
-        <SectionHeading eyebrow="// selects">Selected work</SectionHeading>
+        <SectionHeading eyebrow="// recent work">Selected work</SectionHeading>
         <Link
           href="/work"
           className="font-mono text-[13px] hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-6"

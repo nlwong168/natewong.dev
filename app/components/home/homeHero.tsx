@@ -18,7 +18,7 @@ export default function HomeHero() {
           />
         </div> */}
         <div className="flex flex-col justify-center md:order-first">
-          <Eyebrow>NATE WONG · CHICAGO</Eyebrow>
+          <Eyebrow>// NATE WONG · CHICAGO</Eyebrow>
           <h1 className="mt-4 mb-4 text-display">
             Clean code. <span className="text-accent">Sharp</span> frames.
           </h1>
@@ -30,12 +30,8 @@ export default function HomeHero() {
             </p>
             <div className="flex gap-4 border-b-1 border-chalk pb-8">
               <Button href="/work">View my work</Button>
-              <Button
-                href="https://github.com/nlwong168"
-                variant="secondary"
-                external
-              >
-                GitHub
+              <Button href="mailto:nlwong168@gmail.com" variant="secondary">
+                Get in touch
               </Button>
             </div>
             {/** Accolades Container */}
@@ -58,15 +54,15 @@ export default function HomeHero() {
 // Experience Array
 const accolades = [
   {
-    title: "WEB",
+    title: "YEARS BUILDING THE WEB",
     data: "10+ yrs",
   },
   {
-    title: "PREVIOUSLY",
-    data: "CARS COMMERCE",
+    title: "10 YEARS AT",
+    data: "DEALER INSPIRE/ CARS COMMERCE",
   },
   {
-    title: "SITES SUPPORTED",
+    title: "LIVE SITES MY TEAM SUPPORTED",
     data: "6,000+",
   },
   {

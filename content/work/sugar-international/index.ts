@@ -7,7 +7,7 @@ import mobileScroll from "./SI_mobileScroll.png";
 export const sugarsInternational: WorkItem = {
   // Details for the Work Card
   photo: desktopImage,
-  alt: "test image",
+  alt: "Screenshot of Sugars International LLC Homepage",
   slug: "sugars-international",
   type: "Client Work",
   title: "Sugars International: a fresh look and tighter structure",
@@ -19,7 +19,7 @@ export const sugarsInternational: WorkItem = {
 
   // Details for the Work Page
   details: [
-    { label: "Role", value: "Web Design & Development" },
+    { label: "Role", value: "Development" },
     { label: "Client", value: "Sugars International, LLC" },
     { label: "Stack", value: "WordPress · Bricks Builder" },
     { label: "Year", value: "2026" },
@@ -27,32 +27,40 @@ export const sugarsInternational: WorkItem = {
   liveUrl: "https://sugarsonline.com",
   problem: [
     "Sugars International wanted a fresh, more polished look for sugarsonline.com through a full-site facelift that also streamlined how content was organized.",
-    "[They started with around a dozen pages and decided to tighten the whole site down to five, putting more weight on the homepage while giving the consultants and blog sections the heaviest lift with fresh styling and new functionality.]",
+    "They started with around a dozen pages and decided to tighten the whole site down to five, putting more weight on the homepage while giving the consultants and blog sections the heaviest lift with fresh styling and new functionality.",
   ],
   process: [
     "I worked from an agreed reference design and translated it into their existing WordPress setup using Bricks Builder. Along the way, the site shifted from roughly twelve pages to five, which meant refreshing the entire site, packing key information cleanly into the homepage, and building out updated styling and new functionality for the consultants and blog areas.",
   ],
   steps: [
     {
-      title: "Platform, Scope & Functionality Check:",
+      title: "Platform, Scope & Functionality Check",
       text: "Reviewed the reference design and confirmed requested functionality against WordPress and Bricks Builder so we had a clear plan before building.",
     },
     {
-      title: "Base Structure & Homepage Build:",
+      title: "Base Structure & Homepage Build",
       text: "Set up the base theme styles, reusable sections, and a fuller homepage to carry more of the core story across the streamlined five-page structure.",
     },
     {
-      title: "Internal Pages, Consultants & Blog:",
+      title: "Internal Pages, Consultants & Blog",
       text: "Built out the remaining internal pages following the style guide and reference design, giving extra focus to the consultants and blog sections to match their requested functionality and specs.",
     },
     {
-      title: "Client Revisions & Launch Prep:",
+      title: "Client Revisions & Launch Prep",
       text: "Worked through a few rounds of client revisions, optimized image assets for the web, and wrapped up staging review for launch.",
     },
   ],
   screenshots: [
-    { src: desktopScroll, alt: "Screenshot 2", scroll: true },
-    { src: mobileScroll, alt: "Screenshot 3", scroll: true },
+    {
+      src: desktopScroll,
+      alt: "Screenshot of Sugars International LLC Homepage on Desktop",
+      scroll: true,
+    },
+    {
+      src: mobileScroll,
+      alt: "Screenshot of Sugars International LLC Homepage on Mobile",
+      scroll: true,
+    },
   ],
   outcome:
     "The redesigned site is live at sugarsonline.com with a cleaner, more cohesive look built inside Bricks Builder.",

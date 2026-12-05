@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nate Wong — Frontend developer",
+  title: "Nate Wong · Frontend Developer & Photographer",
   description:
     "Frontend developer in Chicago, building clean, fast websites with a photographer’s eye.",
 };

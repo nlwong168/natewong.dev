@@ -15,9 +15,9 @@ export default function AboutStory() {
           photography. Studying computer science at NIU (Go Huskies!) gave me
           the technical foundation to build things, and picking up a camera
           around the same time taught me how to pay close attention to framing,
-          light, and small visual details. After college, I spent ten years at
-          Dealer Inspire, growing from a frontend developer into leading a team
-          across thousands of live sites and brand templates.
+          light, and small visual details. After college, I spent eleven years
+          at Dealer Inspire, growing from a frontend developer into leading a
+          team across thousands of live sites and brand templates.
         </p>
         <p className="opacity-80">
           One of my favorite parts of the job is talking with people and turning

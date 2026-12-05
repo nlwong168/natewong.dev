@@ -21,7 +21,7 @@ export default function AboutHero() {
             layout, and sweating the small details.
           </p>
           <Button href="/Nate_Wong_Resume.pdf" external className="mt-8">
-            Download resume
+            View resume
           </Button>
         </div>
         <Image
