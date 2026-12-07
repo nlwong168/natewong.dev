@@ -14,7 +14,7 @@ export default function AboutToolkit() {
           key={item.type}
           className="py-4 flex items-center gap-1 border-t border-chalk/15 last:border-b"
         >
-          <p className="text-accent font-mono text-meta uppercase min-w-[100px] md:min-w-[200px]">
+          <p className="text-chalk/70 font-mono text-meta uppercase min-w-[100px] md:min-w-[200px]">
             {item.type}
           </p>
           <p>{item.name}</p>
