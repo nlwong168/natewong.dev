@@ -65,7 +65,7 @@ export const sugarsInternational: WorkItem = {
     },
   ],
   outcome:
-    "The redesigned site is live at sugarsonline.com with a cleaner, more cohesive look built inside Bricks Builder.",
+    "The site went from about a dozen pages to five, with a stronger homepage and rebuilt consultants and blog sections. It’s live at sugarsonline.com.",
   learned:
     "This was also my first time working with Bricks Builder, and it was a great reminder of how much fun it is to pick up a new tool on a real project. Having a clear reference design and defined scope upfront made it easy to focus on learning the builder and shipping clean layouts without second guessing the plan.",
   //testimonial: { quote: "This is a quote", name: "Nate Wong" },
