@@ -53,13 +53,15 @@ export const sugarsInternational: WorkItem = {
   screenshots: [
     {
       src: desktopScroll,
-      alt: "Screenshot of Sugars International LLC Homepage on Desktop",
-      scroll: true,
+      alt: "Sugars International homepage on desktop",
+      device: "desktop",
+      caption: "Desktop homepage",
     },
     {
       src: mobileScroll,
-      alt: "Screenshot of Sugars International LLC Homepage on Mobile",
-      scroll: true,
+      alt: "Sugars International homepage on a phone",
+      device: "mobile",
+      caption: "Mobile homepage",
     },
   ],
   outcome:

@@ -1,3 +1,5 @@
+import NavLink from "@/app/components/navLink";
+
 import Link from "next/link";
 import Container from "@/app/components/container";
 
@@ -13,8 +15,8 @@ export default function Navbar() {
           aria-label="Main"
           className="flex flex-wrap items-center gap-6 font-mono text-[13px]"
         >
-          <Link href="/work">{"// work"}</Link>
-          <Link href="/about">{"// about"}</Link>
+          <NavLink href="/work">{"// work"}</NavLink>
+          <NavLink href="/about">{"// about"}</NavLink>
           <a
             href="/Nate_Wong_Resume.pdf"
             target="_blank"

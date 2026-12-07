@@ -175,20 +175,49 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
       )}
       {item.screenshots && (
         <Container className="pt-16 md:pt-24">
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid items-start gap-6 md:grid-cols-[2fr_1fr]">
             {item.screenshots.map((shot) => (
-              <div
+              <figure
                 key={shot.alt}
-                className="relative aspect-video overflow-hidden border border-ink/15"
+                className={
+                  shot.device === "mobile" ? "mx-auto w-full max-w-75" : ""
+                }
               >
-                <Image
-                  src={shot.src}
-                  alt={shot.alt}
-                  fill
-                  sizes="(min-width: 768px) 560px, 100vw"
-                  className={`object-cover object-top ${shot.scroll ? "motion-safe:animate-browse" : ""}`}
-                />
-              </div>
+                <div className="border border-ink/15 bg-chalk">
+                  {/* Browser-window bar */}
+                  <div
+                    aria-hidden="true"
+                    className="flex gap-1.5 border-b border-ink/15 px-3 py-2.5"
+                  >
+                    <span className="size-2 bg-ink/20" />
+                    <span className="size-2 bg-ink/20" />
+                    <span className="size-2 bg-ink/20" />
+                  </div>
+
+                  {/* The screenshot scrolls inside this box */}
+                  <div
+                    tabIndex={0}
+                    role="region"
+                    aria-label={`${shot.caption}, scrollable screenshot`}
+                    className="h-120 overflow-y-auto focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent-ink"
+                  >
+                    <Image
+                      src={shot.src}
+                      alt={shot.alt}
+                      placeholder="blur"
+                      sizes={
+                        shot.device === "mobile"
+                          ? "300px"
+                          : "(min-width: 768px) 740px, 100vw"
+                      }
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <figcaption className="mt-3 font-mono text-label uppercase opacity-70">
+                  {shot.caption} · scroll to explore
+                </figcaption>
+              </figure>
             ))}
           </div>
         </Container>

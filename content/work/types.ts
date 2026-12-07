@@ -45,7 +45,8 @@ export type WorkItem = {
   screenshots?: {
     src: StaticImageData;
     alt: string;
-    scroll?: boolean;
+    device?: "desktop" | "mobile";
+    caption?: string;
   }[];
   outcome?: string;
   testimonial?: Testimonial;
