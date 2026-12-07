@@ -5,12 +5,12 @@
 
   /* Colors from the theme sheet */
 
-  --color-carbon: #15171a; /* Dark Sections with texture */
-  --color-accent: #ff7a45; /* Primary Buttons and high lights */
-  --color-accent-ink: #b8420e; /* Orange for small text, readable on chalk/steel */
-  --color-ink: #16181c; /* Text on steel and status bars */
-  --color-steel: #e3e4e6; /* Light page background */
-  --color-chalk: #ededea; /* Text on carbon and Cards on steel backgrounds */
+  --color-carbon: #0e2a47; /* Navy: dark sections */
+  --color-accent: #41b6e6; /* Chicago flag blue: buttons and big highlights on navy */
+  --color-accent-ink: #c8102e; /* Flag-star red: small labels on light backgrounds */
+  --color-ink: #0f1822; /* Text on light backgrounds */
+  --color-steel: #eef4f9; /* Light page background, faint blue tint */
+  --color-chalk: #ffffff; /* Text on navy; cards on light backgrounds */
 
   /* Type scale */
 
@@ -154,12 +154,20 @@
 @utility bg-carbon {
   background: linear-gradient(
     135deg,
-    #0d0e10 0%,
-    #2b2f35 22%,
-    #15171a 40%,
-    #3a3f46 58%,
-    #15171a 76%,
-    #0d0e10 100%
+    #081b30 0%,
+    #163a61 22%,
+    #0e2a47 40%,
+    #1a4370 58%,
+    #0e2a47 76%,
+    #081b30 100%
   );
   background-size: 300% 300%;
+}
+
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-carbon);
+  }
 }

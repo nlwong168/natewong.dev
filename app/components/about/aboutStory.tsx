@@ -22,7 +22,7 @@ export default function AboutStory() {
         <p className="opacity-80">
           One of my favorite parts of the job is talking with people and turning
           their ideas into something real. As nerdy as it sounds, I genuinely
-          love discovery calls. Digging into what isn't working, solving the
+          love discovery calls. Digging into what isn’t working, solving the
           puzzle, and building an interface that feels right to use never gets
           old.
         </p>

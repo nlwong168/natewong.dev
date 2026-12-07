@@ -11,7 +11,7 @@ export default function WorkCard({ item }: { item: WorkItem }) {
   return (
     <Link
       href={`/work/${item.slug}`}
-      className="group flex h-full flex-col border border-ink/15 bg-chalk transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="group flex h-full flex-col border border-ink/15 bg-chalk transition-colors focus-ring"
     >
       <div className="relative aspect-16/10 overflow-hidden">
         <Image

@@ -32,7 +32,7 @@ export default function Button({
     <Link
       href={href}
       {...(external && { target: "_blank", rel: "noopener noreferrer" })}
-      className={`inline-flex items-center gap-2 font-mono text-[13px] font-semibold rounded transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${variants[variant]} ${sizes[size]} ${className}`}
+      className={`inline-flex items-center gap-2 font-mono text-[13px] font-semibold rounded transition-colors focus-ring ${variants[variant]} ${sizes[size]} ${className}`}
     >
       {children}
       <span aria-hidden="true">{external ? "↗" : "→"}</span>
