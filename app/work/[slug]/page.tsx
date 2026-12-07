@@ -225,10 +225,10 @@ export default async function WorkItemPage({ params }: WorkPageProps) {
       {item.testimonial && (
         <Container className="pt-16 md:pt-24">
           <figure className="border-y border-ink/15 py-10">
-            <blockquote className="max-w-205 text-[1.75rem] leading-snug tracking-tight">
-              <span className="text-accent-ink">“</span>
+            <blockquote className="max-w-205 text-[1.25rem] italic leading-snug tracking-tight">
+              <span className="text-accent">“ </span>
               {item.testimonial.quote}
-              <span className="text-accent-ink">”</span>
+              <span className="text-accent"> ”</span>
             </blockquote>
             <figcaption className="mt-4 font-mono text-label uppercase opacity-70">
               {item.testimonial.name}

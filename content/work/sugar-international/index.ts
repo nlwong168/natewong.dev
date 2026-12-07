@@ -68,5 +68,9 @@ export const sugarsInternational: WorkItem = {
     "The site went from about a dozen pages to five, with a stronger homepage and rebuilt consultants and blog sections. It’s live at sugarsonline.com.",
   learned:
     "This was also my first time working with Bricks Builder, and it was a great reminder of how much fun it is to pick up a new tool on a real project. Having a clear reference design and defined scope upfront made it easy to focus on learning the builder and shipping clean layouts without second guessing the plan.",
-  //testimonial: { quote: "This is a quote", name: "Nate Wong" },
+  testimonial: {
+    quote:
+      "Working with Nate on our website redesign was a great experience from start to finish. He was incredibly organized, punctual, and communicative throughout the entire process. He took the time to understand our vision and what we wanted to accomplish, and was thoughtful in bringing those ideas to life. The project was completed on time, and we truly appreciated his professionalism, attention to detail, and commitment to making sure we were happy with the final result.",
+    name: "Amanda",
+  },
 };
